@@ -20,7 +20,7 @@ INI 分节、等号赋值和分号注释，区分大小写。最多 128 项，�
 Install via the K package manager (`k >= 0.8.5`) with SemVer range resolution:
 
 ```sh
-k add kense-labs/k-config-ini --version "^0.2.2"
+k add kense-labs/k-config-ini --version "^0.3.0"
 k lock
 k audit
 ```

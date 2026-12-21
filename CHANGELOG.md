@@ -2,6 +2,14 @@
 
 All notable changes to `k-config-ini` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `reset`, `count`, `has`, `get`, `get_or`, `get_section_key`, and `get_i64` to `config_ini`.
+
+### Changed
+- Replaced full `Config` struct copying and per-line heap string allocations in `read_section` with staged writes and a zero-allocation line scanner.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
